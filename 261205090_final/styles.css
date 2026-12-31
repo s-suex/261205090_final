@@ -1,0 +1,98 @@
+@charset "UTF-8";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin:0;
+  display:flex;
+  min-height:100vh;
+  justify-content:center;
+  align-items:center;
+  flex-direction: column;
+  font-family: sans-serif;
+  color: #ffffff;
+  background-color: #000000;
+}
+
+.title {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  bottom: 85%;
+  background-color: #2c3e50;
+  color: #ff5e00;
+  padding: 4px 16px;
+}
+
+.scene {
+  position: relative;
+  width: 480px;
+  height: 360px;
+  overflow: hidden;
+  background: #1b2845;
+  transition: background-color 25s ease;
+}
+
+.scene.sunrise {
+  background: #87ceeb;
+}
+
+.sun {
+  position: absolute;
+  left: 50%;
+  bottom: -80px;
+  width: 80px;
+  height: 80px;
+  margin-left: -40px;
+  border-radius: 50%;
+  background: #ff5b00;
+  box-shadow: 0 0 30px #ffae42;
+  transition: bottom 25s ease-out, background-color 25s ease;
+}
+
+.scene.sunrise .sun {
+  bottom: 140px;
+  background: #ffd166;
+}
+
+.horizon {
+  position: absolute;
+  top: 80%;
+  left: 0px;
+  right: 0px;
+  bottom: 0px;
+  background: #192229;
+  transition: background-color 25s ease;
+}
+
+.scene.sunrise .horizon {
+  background: #5c6b70;
+}
+
+.happynewyear {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 48px;
+  color: #ff5b00;
+  opacity: 0;
+  white-space: nowrap; 
+  transition: opacity 1s ease-in-out 25s;
+}
+
+.scene.sunrise .happynewyear {
+  opacity: 1;
+}
+
+#button {
+  padding: 4px 16px;
+  cursor: pointer;
+}
