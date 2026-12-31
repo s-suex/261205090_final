@@ -38,7 +38,7 @@
 
 ## 参考文献
 
-<div style="padding-left: 2.5em; text-indent: -2.5em; line-height: 1.6;">
+<div style="padding-left: 1.5em; text-indent: -1.5em;">
 
 [1] 藤子・F・不二雄, “ぐ〜たらお正月セット,” ドラえもん, vol.35, p.34, 小学館, 東京都, 2019.
 
